@@ -9,7 +9,7 @@
 
 ## 01 / ABOUT ME
 
-I am an independent creator, creative technologist and software development student based in Mexico.
+I am a designer, independent creator, creative technologist and software development student based in Mexico.
 
 My work explores the intersection of artificial intelligence, software development, education, experimental music, philosophy and digital culture.
 
@@ -80,7 +80,7 @@ It is also a medium for creating possibilities.
 
 ## EN ESPAÑOL
 
-Soy un creador independiente, tecnólogo creativo y estudiante de desarrollo de software.
+Soy diseñador, creador independiente, tecnólogo creativo y estudiante de desarrollo de software.
 
 Trabajo en la intersección entre la inteligencia artificial, el software, la educación, la música experimental y la filosofía.
 
